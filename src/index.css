@@ -1,0 +1,35 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #1a1a2e;
+  --surface: #16213e;
+  --surface2: #0f3460;
+  --border: #1f4a8a33;
+  --text: #e2e8f0;
+  --text-muted: #94a3b8;
+  --focus-color: #e94560;
+  --break-color: #43d08a;
+  --long-break-color: #58a6ff;
+  --radius: 16px;
+}
+
+[data-theme="light"] {
+  --bg: #f0f4ff;
+  --surface: #ffffff;
+  --surface2: #e8eeff;
+  --border: #c7d2fe44;
+  --text: #1e1b4b;
+  --text-muted: #6366f1;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  font-size: 14px;
+  transition: background 0.4s, color 0.4s;
+}
+
+button { cursor: pointer; font-family: inherit; }
+input  { font-family: inherit; font-size: inherit; }
